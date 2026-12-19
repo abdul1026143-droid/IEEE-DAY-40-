@@ -1,12 +1,17 @@
+
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  /* Allow access through your local network IP */
+  allowedDevOrigins: ["192.168.57.102"],
+
   experimental: {
     agentFeedback: true,
   },
+
   cacheComponents: true,
   partialPrefetching: true,
+
   turbopack: {
     rules: {
       "*.css": {
@@ -18,3 +23,4 @@ const nextConfig: NextConfig = {
 };
 
 export default nextConfig;
+
